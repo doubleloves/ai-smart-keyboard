@@ -3,7 +3,7 @@
 const fs = require('fs');
 const eprj3 = require('/Users/yp/Documents/lumix/pcb/eda_docs/easyeda-eprj3-skill/scripts/lib/eprj3');
 
-const pcbPath = '/Users/yp/Documents/ai智能键盘/rev0.13/project/pcb/PCB1.epcb2';
+const pcbPath = '/Users/yp/Documents/ai智能键盘/hardware/project/pcb/PCB1.epcb2';
 const r12Path = '/Users/yp/Documents/ai智能键盘/rev0.12/project/pcb/PCB1.epcb2';
 const routed = JSON.parse(fs.readFileSync('/tmp/rev13_routed.json', 'utf8'));
 

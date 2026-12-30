@@ -20,7 +20,7 @@ const fs = require('fs');
 const drc = require('/Users/yp/Documents/lumix/pcb/eda_docs/easyeda-eprj3-skill/scripts/lib/drc');
 const G = require('/Users/yp/Documents/lumix/pcb/eda_docs/easyeda-eprj3-skill/scripts/lib/geom');
 
-const EPCB = process.argv[2] || '/Users/yp/Documents/ai智能键盘/rev0.13/project/pcb/PCB1.epcb2';
+const EPCB = process.argv[2] || '/Users/yp/Documents/ai智能键盘/hardware/project/pcb/PCB1.epcb2';
 const OUT = process.argv[3] || '/tmp/rev13_routed.json';
 
 const geo = drc.pcbGeometry(EPCB);

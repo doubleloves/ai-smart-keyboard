@@ -3,7 +3,7 @@
 const fs = require('fs');
 const drc = require('/Users/yp/Documents/lumix/pcb/eda_docs/easyeda-eprj3-skill/scripts/lib/drc');
 
-const epcb = '/Users/yp/Documents/ai智能键盘/rev0.13/project/pcb/PCB1.epcb2';
+const epcb = '/Users/yp/Documents/ai智能键盘/hardware/project/pcb/PCB1.epcb2';
 const outSvg = '/tmp/rev13_pcb_zh.svg';
 const geo = drc.pcbGeometry(epcb);
 
