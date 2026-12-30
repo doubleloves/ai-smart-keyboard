@@ -1,0 +1,156 @@
+error D004: net "3V3" is not fully routed (34 pads in 31 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "VBUS" is not fully routed (13 pads in 11 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_REGN" is not fully routed (4 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_SW1" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_BTST1" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_SW2" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_BTST2" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "SYS" is not fully routed (9 pads in 8 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BAT" is not fully routed (6 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BST_VIN" is not fully routed (4 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "5V" is not fully routed (85 pads in 84 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BST_HYS" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "F_CS" is not fully routed (3 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "F_HOLD" is not fully routed (3 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "F_WP" is not fully routed (3 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "F_DI" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_PMID" is not fully routed (4 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BAT_POS" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "FUEL_ALRT" is not fully routed (3 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_RST" is not fully routed (3 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BUCK_FB" is not fully routed (4 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL0" is not fully routed (9 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL1" is not fully routed (9 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL2" is not fully routed (9 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL3" is not fully routed (9 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL4" is not fully routed (9 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL5" is not fully routed (9 pads in 9 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL6" is not fully routed (9 pads in 8 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL7" is not fully routed (9 pads in 9 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL8" is not fully routed (9 pads in 9 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "COL9" is not fully routed (7 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "CC1" is not fully routed (4 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "USB_DM" is not fully routed (4 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "USB_DP" is not fully routed (4 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "CC2" is not fully routed (4 pads in 4 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "TP_INT" is not fully routed (3 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "I2C1_SDA" is not fully routed (6 pads in 5 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "TP_RST" is not fully routed (3 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "I2C1_SCL" is not fully routed (6 pads in 6 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_MISO" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_BL" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_SCK" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_MOSI" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_DC" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "DISP_CS" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW0" is not fully routed (11 pads in 11 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW1" is not fully routed (11 pads in 11 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW2" is not fully routed (11 pads in 11 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW3" is not fully routed (11 pads in 11 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW4" is not fully routed (11 pads in 9 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW5" is not fully routed (11 pads in 7 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW6" is not fully routed (10 pads in 9 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "ROW7" is not fully routed (10 pads in 9 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BUCK_SW" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "LED_DIN" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BOOT0" is not fully routed (3 pads in 3 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_PROG" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_INT" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_CE" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_ILIM" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BST_SS" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BST_FB" is not fully routed (3 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BST_EN" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_TS" is not fully routed (3 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BQ_QON" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "PD_INT" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BUCK_EN" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BUCK_PG" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "CTG" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "CELL" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "QSTRT" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+error D004: net "BST_SW" is not fully routed (2 pads in 2 disconnected groups)
+  fix: connect the isolated pad groups with explicit pcb.tracks and use pcb.vias where the layer changes
+warn D007: 15 pad(s) have no net: J1.B8 J1.A8 J1.17 J1.18 J1.19 J1.20
+  fix: re-run build.js --force — PCB pad nets come from parts[].pins; a pad with no net means its pin mapping lost an entry
+warn D010: pad J1.17 has a -8.9 mil annular ring (copper 49.213, drill 66.93) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+warn D010: pad J1.18 has a -8.9 mil annular ring (copper 49.213, drill 66.93) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+warn D010: pad J1.19 has a 0.0 mil annular ring (copper 55.118, drill 55.118) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+warn D010: pad J1.20 has a 0.0 mil annular ring (copper 55.118, drill 55.118) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+drc 957 pads, 3217 tracks, 99 vias, 2 pours
+drc score 0/100 (72 error(s), 5 warning(s))

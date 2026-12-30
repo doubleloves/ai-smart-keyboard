@@ -1,0 +1,602 @@
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D003: track crosses the board outline
+  fix: move that copper in pcb.tracks / pcb.place, or enlarge board.width/height in design.json, then rebuild
+error D013: footprints D14 and STAB1 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints D42 and STAB2 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints D55 and STAB3 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints D66 and STAB4 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints D75 and STAB5 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints K14 and STAB1 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints K42 and STAB2 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints K55 and STAB3 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints K66 and STAB4 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints K75 and STAB5 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints LED14 and STAB1 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints LED42 and STAB2 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints LED55 and STAB3 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints LED66 and STAB4 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints LED75 and STAB5 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+error D013: footprints STAB2 and STAB4 overlap
+  fix: move one of them in pcb.place — parts[].footprint outlines must not intersect
+warn D010: pad J1.13 has a -3.9 mil annular ring (copper 43.307, drill 51.181) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+warn D010: pad J1.14 has a -3.9 mil annular ring (copper 43.307, drill 51.181) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+warn D010: pad J1.13 has a 3.9 mil annular ring (copper 47.244, drill 39.37) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+warn D010: pad J1.14 has a 3.9 mil annular ring (copper 47.244, drill 39.37) — min 4
+  fix: grow the pad in the footprint (generate-footprint.js pads num:x:y:w:h[:drill]) so the ring reaches 4 mil
+drc 953 pads, 4119 tracks, 740 vias, 9 pours
+drc score 0/100 (296 error(s), 4 warning(s))
