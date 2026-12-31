@@ -68,6 +68,8 @@ USB-C (J1, 5V~20V PD)
 - **防鬼键二极管**：经网表与焊盘逐键校验，**78 / 78 颗轴体均串联独立 `1N4148WS`（`C909968`）二极管**，方向一致（`ROW` ↔ 轴体 ↔ `D.2` → `D.1` ↔ `COL`），硬件层 100% 支持全键无冲（固件启用 USB HID NKRO 报表即可）。
 - **机械孔位**：轴座封装 `MX_HOTSWAP_BOT` 包含 Bottom 层 `100×100 mil` 热插拔焊盘 + 5 颗 NPTH 机械孔（`Ø4.0 mm` 轴心、`2×Ø1.7 mm` 五脚定位、`2×Ø3.0 mm` 轴座脚）；5 组大键采用 `STAB_1SIDE_NPTH` 左右分离式 PCB 卫星轴 NPTH 孔（南侧 `Ø3.99 mm`、北侧 `Ø3.05 mm`，避让北向 RGB LED）。
 
+[layout/keyboard_layout.png]
+
 ### 2. 2.8" 电容触摸屏与 `J2`（18P FPC）接口
 - **适配屏幕**：微雪 Waveshare **2.8inch Capacitive Touch LCD（SKU `27579`）**，外形 `50.54 × 73.06 mm`（竖屏，有效显示区 `43.20 × 57.60 mm`），`240×320` `ST7789`（SPI）+ `CST328/CST3530`（I2C 触摸），原生 18P 0.5 mm FPC 排线（[官方文档](https://docs.waveshare.net/2.8inch_Capacitive_Touch_LCD)）。
 - **主板连接器 `J2`**：`HC-FPC-0.5-18P-FHH20`（LCSC `C49166772`，双面接触下翻盖，位于 `(332.0, 79.0) mm`）。
@@ -137,6 +139,8 @@ USB-C (J1, 5V~20V PD)
 
 [case/renders/01_hero_iso.png]
 [case/renders/02_exploded_assembly.png]
+[case/renders/03_rear_ports_detail.png]
+[case/renders/04_right_module_closeup.png]
 
 | 结构模块 | 设计参数与验收要点 |
 |---|---|
