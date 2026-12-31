@@ -4,7 +4,7 @@
 > **定位**：78 键热插拔三模 AI 语音机械键盘 4 层 PCB 硬件设计工程（ESP32-S3 + 2.8" 电容触摸屏 + 全双工 I2S 麦克风/3.2W 功放 + USB-C PD 升降压快充 + 10A 同步升压 RGB 供电）  
 > **维护约定**：本仓库仅保留**最新一份完整工程（`hardware/`）**与**本篇汇总文档（`README.md`）**，每次硬件迭代均同步刷新工程并重新汇总本文档。
 
-[hardware/preview/pcb.png]
+![AI 智能键盘 Rev0.13 四层 PCB 预览图](hardware/preview/pcb.png)
 
 ## 一、核心规格与验收概览
 
@@ -68,7 +68,7 @@ USB-C (J1, 5V~20V PD)
 - **防鬼键二极管**：经网表与焊盘逐键校验，**78 / 78 颗轴体均串联独立 `1N4148WS`（`C909968`）二极管**，方向一致（`ROW` ↔ 轴体 ↔ `D.2` → `D.1` ↔ `COL`），硬件层 100% 支持全键无冲（固件启用 USB HID NKRO 报表即可）。
 - **机械孔位**：轴座封装 `MX_HOTSWAP_BOT` 包含 Bottom 层 `100×100 mil` 热插拔焊盘 + 5 颗 NPTH 机械孔（`Ø4.0 mm` 轴心、`2×Ø1.7 mm` 五脚定位、`2×Ø3.0 mm` 轴座脚）；5 组大键采用 `STAB_1SIDE_NPTH` 左右分离式 PCB 卫星轴 NPTH 孔（南侧 `Ø3.99 mm`、北侧 `Ø3.05 mm`，避让北向 RGB LED）。
 
-[layout/keyboard_layout.png]
+![78 键配列布局图](layout/keyboard_layout.png)
 
 ### 2. 2.8" 电容触摸屏与 `J2`（18P FPC）接口
 - **适配屏幕**：微雪 Waveshare **2.8inch Capacitive Touch LCD（SKU `27579`）**，外形 `50.54 × 73.06 mm`（竖屏，有效显示区 `43.20 × 57.60 mm`），`240×320` `ST7789`（SPI）+ `CST328/CST3530`（I2C 触摸），原生 18P 0.5 mm FPC 排线（[官方文档](https://docs.waveshare.net/2.8inch_Capacitive_Touch_LCD)）。
@@ -137,10 +137,11 @@ USB-C (J1, 5V~20V PD)
 
 基于 `hardware/design.json` 全部坐标 1:1 参数化建模（脚本：[scripts/build_case_blender.py](scripts/build_case_blender.py)），已完成三维结构与装配干涉审计并导出可直接切片打印 / CNC 加工的放平 STL：
 
-[case/renders/01_hero_iso.png]
-[case/renders/02_exploded_assembly.png]
-[case/renders/03_rear_ports_detail.png]
-[case/renders/04_right_module_closeup.png]
+| 3D 外壳整体渲染 | 爆炸装配图 |
+| :---: | :---: |
+| ![3D 外壳整体渲染](case/renders/01_hero_iso.png) | ![3D 外壳爆炸装配图](case/renders/02_exploded_assembly.png) |
+| **后置接口细节** | **右侧屏幕与语音模块特写** |
+| ![后置接口细节](case/renders/03_rear_ports_detail.png) | ![右侧屏幕与语音模块特写](case/renders/04_right_module_closeup.png) |
 
 | 结构模块 | 设计参数与验收要点 |
 |---|---|
